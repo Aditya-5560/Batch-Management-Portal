@@ -1,0 +1,59 @@
+<!--
+  File Name        : index.html
+  Description      : Simple frontend interface for the Batch Management Portal web application.
+  Author           : Aditya Salunkhe
+  Input            : Batch ID, Batch Name, and Batch Fees entered by the user
+  Output           : HTTP status code and JSON response displayed in the Server Response box
+  Algorithm        : Minimal HTML5 form bound to JavaScript Fetch API handlers.
+  Time Complexity  : O(1) DOM interaction
+  Space Complexity : O(1)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Batch Management Portal</h1>
+            <h2>Training Batch &amp; Fee Portal</h2>
+        </header>
+
+        <section class="card">
+            <div class="field">
+                <label for="batchId">Batch ID</label>
+                <input type="text" id="batchId" placeholder="Required for Search, Update, Delete">
+            </div>
+
+            <div class="field">
+                <label for="batchName">Batch Name</label>
+                <input type="text" id="batchName" placeholder="e.g. Pre-Placement Activity (PPA)">
+            </div>
+
+            <div class="field">
+                <label for="batchFees">Batch Fees</label>
+                <input type="number" id="batchFees" min="0" placeholder="e.g. 30000">
+            </div>
+
+            <div class="actions">
+                <button type="button" onclick="addBatch()">Add Batch</button>
+                <button type="button" onclick="getBatches()">Display Batches</button>
+                <button type="button" onclick="getBatch()">Search Batch</button>
+                <button type="button" onclick="updateBatch()">Update Batch</button>
+                <button type="button" class="danger" onclick="deleteBatch()">Delete Batch</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h3>Server Response</h3>
+            <pre id="output">Ready.</pre>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

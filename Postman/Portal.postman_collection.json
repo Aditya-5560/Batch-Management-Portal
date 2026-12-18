@@ -1,0 +1,148 @@
+{
+  "info": {
+    "name": "Batch Management Portal API",
+    "description": "Postman collection for testing CRUD and health check endpoints of the Batch Management Portal Spring Boot REST API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    },
+    {
+      "key": "batchId",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/check",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "check"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Batch",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Pre-Placement Activity (PPA)\",\n  \"fees\": 30000\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/batches",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "batches"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Batches",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/batches",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "batches"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Batch by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/batches/id/{{batchId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "batches",
+            "id",
+            "{{batchId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Batch by ID",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"PPA Advanced\",\n  \"fees\": 34000\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/batches/id/{{batchId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "batches",
+            "id",
+            "{{batchId}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Batch by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/batches/id/{{batchId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "batches",
+            "id",
+            "{{batchId}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
+

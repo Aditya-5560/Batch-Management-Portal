@@ -1,0 +1,42 @@
+# Build outputs
+target/
+**/target/
+build/
+**/build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper jar (kept excluded per Spring Initializr default)
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Environment & secrets
+.env
+*.pem
+
+# IDE & OS metadata
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+.DS_Store
+*.swp
+*.swo
+*~
+*.log

@@ -1,0 +1,122 @@
+/*
+ * File Name        : style.css
+ * Description      : Minimal stylesheet for the Batch Management Portal frontend.
+ * Author           : Aditya Salunkhe
+ * Input            : HTML elements and classes in index.html
+ * Output           : Clean, centered card layout with readable inputs and response block
+ * Algorithm        : Basic flexbox layout and simple form control styling.
+ * Time Complexity  : O(1)
+ * Space Complexity : O(1)
+ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f5f7fa;
+    color: #1f2937;
+    padding: 2rem 1rem;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    color: #111827;
+}
+
+.header h2 {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #4b5563;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 1.25rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 0.9rem;
+}
+
+.field label {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.field input {
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+button {
+    padding: 0.55rem 0.9rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button.danger {
+    background-color: #dc2626;
+}
+
+button.danger:hover {
+    background-color: #b91c1c;
+}
+
+.card h3 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+#output {
+    background: #111827;
+    color: #f3f4f6;
+    padding: 1rem;
+    border-radius: 6px;
+    min-height: 160px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.88rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
